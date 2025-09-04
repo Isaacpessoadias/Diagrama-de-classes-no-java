@@ -28,8 +28,8 @@ abstract class Emenda {
         return 0.0;
     }
 
-    public int getId() { return id; }
-    public String getAutor() { return autor; }
-    public double getValor() { return valor; }
-    public String getData() { return data; }
+    public int getId() { return this.id; }
+    public String getAutor() { return this.autor; }
+    public double getValor() { return this.valor; }
+    public String getData() { return this.data; }
 }

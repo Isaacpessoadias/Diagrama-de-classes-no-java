@@ -6,5 +6,5 @@ class EmendaComissao extends Emenda {
         this.comissao = comissao;
     }
 
-    public String getComissao() { return comissao; }
+    public String getComissao() { return this.comissao; }
 }

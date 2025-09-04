@@ -6,6 +6,6 @@ class EmendaIndividual extends Emenda {
         this.tipoTransf = tipoTransf;
     }
 
-   public String getTipoTransf() { return tipoTransf; }
+   public String getTipoTransf() { return this.tipoTransf; }
 }
 

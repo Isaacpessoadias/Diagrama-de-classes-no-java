@@ -6,5 +6,5 @@ class EmendaBancada extends Emenda {
         this.bancada = bancada;
     }
 
-    public String getBancada() { return bancada; }
+    public String getBancada() { return this.bancada; }
 }

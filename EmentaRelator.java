@@ -8,6 +8,6 @@ class EmendaRelator extends Emenda {
         this.beneficiario = beneficiario;
     }
 
-    public String getRelator() { return relator; }
-    public String getBeneficiario() { return beneficiario; }
+    public String getRelator() { return this.relator; }
+    public String getBeneficiario() { return this.beneficiario; }
 }
